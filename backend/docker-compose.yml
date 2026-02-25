@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  usuarios-service:
+    build: ./usuarios
+    container_name: abc-usuarios
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+    restart: unless-stopped
+    networks:
+      - abc-network
+
+  pedidos-service:
+    build: ./pedidos
+    container_name: abc-pedidos
+    ports:
+      - "3002:3002"
+    environment:
+      - NODE_ENV=production
+      - PORT=3002
+    restart: unless-stopped
+    networks:
+      - abc-network
+    depends_on:
+      - usuarios-service
+
+  pagos-service:
+    build: ./pagos
+    container_name: abc-pagos
+    ports:
+      - "3003:3003"
+    environment:
+      - NODE_ENV=production
+      - PORT=3003
+    restart: unless-stopped
+    networks:
+      - abc-network
+    depends_on:
+      - pedidos-service
+
+networks:
+  abc-network:
+    driver: bridge
