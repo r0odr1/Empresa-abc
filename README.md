@@ -36,6 +36,10 @@ abc-platform/
 
 ## 📷 Capturas de pantalla
 
+### 💻 Desktop
+
+<img width="1913" height="897" alt="Captura de pantalla 2026-02-25 105615" src="https://github.com/user-attachments/assets/52a66e40-d224-4402-9052-4d0bb893e0ee" />
+
 <img width="1912" height="902" alt="Captura de pantalla 2026-02-24 144946" src="https://github.com/user-attachments/assets/455e8953-2686-4c46-bd80-ca76273749cd" />
 
 <img width="1910" height="900" alt="Captura de pantalla 2026-02-24 145003" src="https://github.com/user-attachments/assets/040fcfed-bdb5-4ed6-9a30-93ae3708a627" />
@@ -55,6 +59,19 @@ abc-platform/
 <img width="1914" height="906" alt="Captura de pantalla 2026-02-24 145226" src="https://github.com/user-attachments/assets/f6cba2f8-c4d5-4dcb-b2ea-97c27b13d8b1" />
 
 <img width="1917" height="903" alt="Captura de pantalla 2026-02-24 145242" src="https://github.com/user-attachments/assets/50999689-5f16-4342-b3cb-b81e32bc357c" />
+
+### 📱 Móvil
+
+<img width="350" alt="iPhone-12-PRO-localhost" src="https://github.com/user-attachments/assets/eac81548-7d3a-41ae-acbd-6d99e401ec03" /> <img width="350" alt="iPhone-12-PRO-localhost (1)" src="https://github.com/user-attachments/assets/ca49ad0b-c2bf-45df-b793-39396ea784e3" /> <img width="350" alt="iPhone-12-PRO-localhost (2)" src="https://github.com/user-attachments/assets/c8b4c485-37de-4eca-b4aa-a180a07e7a60" /> <img width="350" alt="iPhone-12-PRO-localhost (3)" src="https://github.com/user-attachments/assets/e70f7f33-9319-4102-a7bf-0b2c1b046b7d" />
+
+### 📟 Tablet
+
+<img width="350" alt="iPad-Air-4-localhost" src="https://github.com/user-attachments/assets/ffec3c42-f817-4831-ba94-38e61ae9f46d" />
+
+
+
+
+
 
 ---
 
